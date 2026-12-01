@@ -1,14 +1,15 @@
-# Ilija Micunovic — iGaming Product Portfolio
+# Ilija Micunovic | Sportsbook Product Portfolio
 
-Personal portfolio site showcasing 15+ years of experience in sportsbook product, integrations, promo mechanics, and multi-market delivery.
+Personal portfolio site: 15+ years in sportsbook, from trading to integrations to frontend product.
 
 **Live:** https://imicunovic83.github.io/
 
 ## Highlights
 
-- 9 markets delivered (Serbia, Austria, Poland, Croatia, Montenegro, BiH, North Macedonia, Uganda, Nigeria)
-- 6+ provider integrations (Exefeed, Betradar, Innbets)
-- Sportsbook UX, CMS configuration, and white-label customization
+- Senior Product Owner at Sportserve, lead frontend PO for the Asian market (B2C and B2B)
+- 6 sportsbook provider integrations (Exefeed, Betradar, Innbets) at AdmiralBet
+- Former Head of Trading: 14 traders covering 9 markets
+- AI-assisted product work: Claude connected to Jira, Confluence, GitLab, Figma and Google Workspace
 - PSPO I certified
 
 ## Tech
