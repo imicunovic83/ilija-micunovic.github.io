@@ -18,5 +18,5 @@ Single-page static site built with HTML + Tailwind CSS. Hosted on GitHub Pages.
 
 ## Contact
 
-- Email: imicunovic83@gmail.com
+- Email: ilijamicunovic@yahoo.com
 - LinkedIn: https://www.linkedin.com/in/ilija-micunovic/
